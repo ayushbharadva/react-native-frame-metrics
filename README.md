@@ -1,5 +1,7 @@
 # react-native-frame-metrics
 
+[![CI](https://github.com/ayushbharadva/react-native-frame-metrics/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushbharadva/react-native-frame-metrics/actions/workflows/ci.yml)
+
 Native frame timing for React Native — dropped frames and UI-thread FPS via a TurboModule, with independent JS-thread instrumentation.
 
 > **Status: pre-release.** The API below is the design target, not yet a shipped implementation. See [Status](#status) for what currently works.
